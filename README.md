@@ -8,7 +8,7 @@ Estudiante de **Desarrollo de Aplicaciones Web (DAW)** y **Técnico en Sistemas 
 * **Bases de datos:** SQLite, MySQL, PostgreSQL
 * **Sistemas y herramientas:** Git, GitHub, Linux, Windows
 
-## Proyecto destacado
+## Proyectos
 * **[MiAgenda — Gestor de tareas con Django](https://github.com/SergioSD15/Proyecto-agenda)**  
   Aplicación web desarrollada en Python con Django y SQLite para crear, listar, modificar y eliminar tareas mediante formularios, vistas, plantillas HTML y archivos estáticos.
 
