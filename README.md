@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Sergio Sánchez Durán
 
-<!--
-**SergioSD15/SergioSD15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Desarrollo de Aplicaciones Web (DAW)** y **Técnico en Sistemas Microinformáticos y Redes (SMR)** con certificación en **Python**. Enfocado en el desarrollo web back-end y full-stack, la creación de aplicaciones CRUD y el trabajo ordenado sobre bases de datos y control de versiones.
 
-Here are some ideas to get you started:
+## Stack principal
+* **Lenguajes:** Python, JavaScript, HTML5, CSS3, SQL
+* **Back-end y frameworks:** Django (arquitectura MTV), desarrollo web CRUD
+* **Bases de datos:** SQLite, MySQL, PostgreSQL
+* **Sistemas y herramientas:** Git, GitHub, Linux, Windows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyecto destacado
+* **[MiAgenda — Gestor de tareas con Django](https://github.com/SergioSD15/Proyecto-agenda)**  
+  Aplicación web desarrollada en Python con Django y SQLite para crear, listar, modificar y eliminar tareas mediante formularios, vistas, plantillas HTML y archivos estáticos.
+
+## Contacto
+* **Correo:** sdsergio015@gmail.com
+* **LinkedIn:** [Enlace LinkedIn]([www.linkedin.com/in/sergio-sánchez-durán-73276441a])
