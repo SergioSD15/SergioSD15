@@ -14,4 +14,4 @@ Estudiante de **Desarrollo de Aplicaciones Web (DAW)** y **Técnico en Sistemas 
 
 ## Contacto
 * **Correo:** sdsergio015@gmail.com
-* **LinkedIn:** [Enlace LinkedIn]([www.linkedin.com/in/sergio-sánchez-durán-73276441a])
+* **LinkedIn:** [Enlace LinkedIn](www.linkedin.com/in/sergio-sánchez-durán-73276441a)
